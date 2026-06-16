@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <rect width="32" height="32" fill="#1e293b" />
+  <!-- Ash details -->
+  <circle cx="8" cy="12" r="2" fill="#0f172a" />
+  <circle cx="24" cy="20" r="3" fill="#0f172a" />
+  <path d="M 4 4 L 12 10" stroke="#334155" stroke-width="2" />
+  <path d="M 20 24 L 28 28" stroke="#334155" stroke-width="2" />
+  <!-- Glowing ember spots -->
+  <circle cx="14" cy="18" r="1.5" fill="#f97316" opacity="0.6" />
+  <circle cx="22" cy="8" r="1" fill="#ef4444" opacity="0.5" />
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- Firefighter body top-down -->
+  <circle cx="32" cy="32" r="20" fill="#1e293b" stroke="#475569" stroke-width="2" />
+  <!-- Yellow shoulders/reflective stripes -->
+  <path d="M 16 20 Q 32 12 48 20" fill="none" stroke="#eab308" stroke-width="4" />
+  <path d="M 14 32 Q 32 24 50 32" fill="none" stroke="#eab308" stroke-width="4" />
+  <!-- Yellow Helmet -->
+  <circle cx="32" cy="30" r="12" fill="#facc15" />
+  <rect x="20" y="28" width="24" height="4" rx="2" fill="#ca8a04" />
+  <!-- Visor -->
+  <path d="M 24 26 Q 32 20 40 26" fill="none" stroke="#38bdf8" stroke-width="3" />
+  <!-- Firehose nozzle pointing right (facing direction) -->
+  <rect x="32" y="28" width="22" height="6" rx="1" fill="#64748b" />
+  <rect x="50" y="26" width="6" height="10" rx="2" fill="#0f172a" />
+  <!-- Hands holding hose -->
+  <circle cx="36" cy="24" r="4" fill="#f87171" />
+  <circle cx="44" cy="36" r="4" fill="#f87171" />
+</svg>

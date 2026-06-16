@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <!-- Grass background -->
+  <rect width="32" height="32" fill="#15803d" />
+  <!-- Pine tree canopy top-down -->
+  <circle cx="16" cy="16" r="12" fill="#065f46" />
+  <circle cx="16" cy="16" r="8" fill="#047857" />
+  <circle cx="16" cy="16" r="4" fill="#10b981" />
+  <!-- Shadow -->
+  <circle cx="18" cy="18" r="12" fill="#000000" opacity="0.15" />
+</svg>

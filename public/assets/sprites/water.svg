@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+  <defs>
+    <radialGradient id="waterGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="1" />
+      <stop offset="50%" stop-color="#0284c7" stop-opacity="0.8" />
+      <stop offset="100%" stop-color="#0369a1" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <circle cx="8" cy="8" r="8" fill="url(#waterGlow)" />
+  <circle cx="8" cy="8" r="3" fill="#ffffff" opacity="0.9" />
+</svg>
